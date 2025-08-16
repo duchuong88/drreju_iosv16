@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1001709038758",
+    "firebase_url": "https://dr-reju-default-rtdb.firebaseio.com",
+    "project_id": "dr-reju",
+    "storage_bucket": "dr-reju.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001709038758:android:14e7ff22bee983acfa9867",
+        "android_client_info": {
+          "package_name": "drreju.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgTMNksYbYlScemZ2GWAbSsAJ2x2X2fmg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
